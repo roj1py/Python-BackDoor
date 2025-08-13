@@ -16,9 +16,10 @@ Multi-threaded server (send & receive simultaneously)
 Easy to read and modify
 
 📂 Files
-server.py   # The command & control server
-client.py   # The reverse shell client
-
+```bash
+  server.py   # The command & control server
+  client.py   # The reverse shell client
+```
 ⚙️ Configuration
 
 In both files, you can edit:
@@ -35,30 +36,32 @@ FORMAT → Encoding (utf-8)
 
 🚀 How to Use
 1️⃣ Start the server
-python3 server.py
-
+```bash
+  python3 server.py
+```
 
 Example output:
 
 [LISTENING] Server running on 192.168.x.x:7777
 
 2️⃣ Run the client
-python3 client.py
-
+```bash
+  python3 client.py
+```
 3️⃣ Send commands
 
 Type commands in the server console.
 Example:
-
+```bash
 $ whoami
 victim-user
-
+```
 4️⃣ Exit
 
 Type:
-
+```bash
 exit(0)
-
+```
 
 to close the connection.
 
